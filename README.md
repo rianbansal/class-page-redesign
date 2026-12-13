@@ -1,3 +1,8 @@
+**Live:** https://rianbansal.github.io/class-page-redesign/ · **Phone view:** https://rianbansal.github.io/class-page-redesign/phones.html
+
+![Desktop](screenshots/1-desktop.png)
+![Phone](screenshots/2-phone.png)
+
 # Class page redesign: what I changed and why
 
 The page's job hasn't changed: it's a student's home for one class, where they see what's new, what's due, and get to everything else. I kept every feature and changed how the page is organised.
